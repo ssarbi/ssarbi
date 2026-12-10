@@ -1,4 +1,4 @@
-# Hi, I'm Yu Hung 👋
+# Hi, I'm Yu Hung (Roger) 👋
 
 **Software Engineer · Kaohsiung, Taiwan**
 
@@ -38,6 +38,7 @@ I'm a software engineer job hunting in the tech industry, focused on building re
 ## 🤝 Let's connect
 
 - GitHub: [@ssarbi](https://github.com/ssarbi)
+- Email: ii7324611@gmail.com
 - I'm happy to talk about software, algorithms, debugging — or a role where I can help.
 
 ---
